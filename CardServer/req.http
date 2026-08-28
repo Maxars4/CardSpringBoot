@@ -1,0 +1,237 @@
+//User
+
+### Получение списка пользователей (корректное)
+GET localhost:8080/user
+### Получение пользователя (корректное)
+GET localhost:8080/user/1
+### Получение пользователя (несуществующий ID)
+GET localhost:8080/user/13432
+### Получение пользователя (неверный формат числа)
+GET localhost:8080/user/p
+
+
+### Добавление пользователя (корректное)
+POST localhost:8080/user
+content-type:application/json
+
+{
+  "login" : "55",
+  "password" : "55",
+  "name" : "55"
+}
+### Добавление пользователя (некорректное дублирование)
+POST localhost:8080/user
+content-type:application/json
+
+{
+  "login" : "1",
+  "password" : "1",
+  "name" : "1"
+}
+### Добавление пользователя (неверный формат объекта)
+POST localhost:8080/user
+content-type:application/json
+
+{
+  "login" : "aaa",
+  "password" : "asd",
+  "name" : "ddd",
+  "regDate" : "ф"
+}
+
+
+### Удаление пользователя (корректное)
+DELETE localhost:8080/user/1
+### Удаление пользователя (несуществующий ID)
+DELETE localhost:8080/user/489798
+### Удаление пользователя (неверный формат числа)
+DELETE localhost:8080/user/p
+
+
+//Category
+
+
+### Получение списка категорий (корректное)
+GET localhost:8080/category
+### Получение категории (корректное)
+GET localhost:8080/category/4
+### Получение категории по ID пользователя (корректное)
+GET localhost:8080/category/user/1
+### Получение категории (несуществующий ID категории)
+GET localhost:8080/category/12334
+### Получение категории по ID пользователя (несуществующий ID пользователя)
+GET localhost:8080/category/search?userId=14334
+### Получение категории (неверный формат числа)
+GET localhost:8080/CardServlet/category?id=р
+
+
+### Добавление категории (корректное)
+POST localhost:8080/category/1
+content-type:application/json
+
+{
+  "name" : "1"
+}
+### Добавление категории (некорректное дублирование)
+POST localhost:8080/category/1
+content-type:application/json
+
+{
+  "name" : "1"
+}
+### Добавление категории (неверный формат объекта)
+POST localhost:8080/category/ad
+content-type:application/json
+
+{
+  "name" : "dsd"
+}
+### Добавление категории (несуществующий пользователь)
+POST localhost:8080/category/13434
+content-type:application/json
+
+{
+  "name" : "ggHNYB"
+}
+
+
+### Обновление категории (корректное)
+PUT localhost:8080/category
+content-type:application/json
+
+{
+  "id" : 2,
+  "name" : "2"
+}
+### Обновление категории (дублирование)
+PUT localhost:8080/category
+content-type:application/json
+
+{
+  "id" : 6,
+  "name" : "2"
+}
+### Обновление категории (несуществующий ID)
+PUT localhost:8080/category
+content-type:application/json
+
+{
+  "id" : 4233,
+  "name" : "gg"
+}
+### Обновление категории (неверный формат объекта)
+PUT localhost:8080/category
+content-type:application/json
+
+{
+  "id" : "s",
+  "name" : "gg"
+}
+
+### Удаление категории (корректное)
+DELETE localhost:8080/category/6
+### Удаление категории (несуществующий ID)
+DELETE localhost:8080/category/134345
+### Удаление категории (неверный формат числа)
+DELETE localhost:8080/category/dd
+
+
+//Card
+
+
+### Получение списка карточек (корректное)
+GET localhost:8080/card
+### Получение карточки по ID (корректное)
+GET localhost:8080/card/1
+### Получение карточки по ID категории (корректное)
+GET localhost:8080/card/category/2
+### Получение карточки по ID пользователя (корректное)
+GET localhost:8080/card/user/2
+### Получение карточки по ID (несуществующий ID)
+GET localhost:8080/card/7434
+### Получение карточки по ID категории (несуществующий ID категории)
+GET localhost:8080/card/search?categoryId=244343
+### Получение карточки по ID категории (несуществующий ID пользователя)
+GET localhost:8080/card/searchByUser?userId=23444
+### Получение карточки по ID (неверный формат числа)
+GET localhost:8080/card/re
+
+
+### Добавление карточки (корректное)
+POST localhost:8080/card/2
+content-type:application/json
+
+{
+  "question" : "2",
+  "answer" : "2"
+}
+### Добавление карточки (некорректное дублирование)
+POST localhost:8080/card/2
+content-type:application/json
+
+{
+  "question" : "2",
+  "answer" : "2"
+}
+### Добавление карточки (неверный формат объекта)
+POST localhost:8080/card/a
+content-type:application/json
+
+{
+  "question" : "iii",
+  "answer" : "iii"
+}
+### Добавление карточки (несуществующая категория)
+POST localhost:8080/card/2433434
+content-type:application/json
+
+{
+  "question" : "iii",
+  "answer" : "iii"
+}
+
+
+### Обновление карточки (корректное)
+PUT localhost:8080/card
+content-type:application/json
+
+{
+  "id" : 3,
+  "question" : "11",
+  "answer" : "11"
+}
+### Обновление карточки (дублирование вопроса)
+PUT localhost:8080/card
+content-type:application/json
+
+{
+  "id" : 4,
+  "question" : "11",
+  "answer" : "11"
+}
+### Обновление карточки (несуществующий ID)
+PUT localhost:8080/card
+content-type:application/json
+
+{
+  "id" : 1223,
+  "question" : "yyyy",
+  "answer" : "iii"
+}
+### Обновление карточки (неверный формат объекта)
+PUT localhost:8080/card
+content-type:application/json
+
+{
+  "id" : "a",
+  "question" : "yyyy",
+  "answer" : "iii"
+}
+
+
+### Удаление карточки (корректное)
+DELETE localhost:8080/card/3
+### Удаление карточки (несуществующий ID)
+DELETE localhost:8080/card/1023
+### Удаление карточки (неверный формат числа)
+DELETE localhost:8080/card/а

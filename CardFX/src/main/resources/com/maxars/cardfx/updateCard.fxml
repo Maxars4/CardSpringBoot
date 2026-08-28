@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.maxars.cardfx.controller.UpdateCardController">
+   <children>
+      <Button layoutX="315.0" layoutY="391.0" mnemonicParsing="false" onAction="#updateButton" text="Обновить">
+         <font>
+            <Font size="29.0" />
+         </font></Button>
+      <Label layoutX="181.0" layoutY="29.0" text="Обновить карточку">
+         <font>
+            <Font size="49.0" />
+         </font>
+      </Label>
+      <Label layoutX="136.0" layoutY="147.0" text="Вопрос">
+         <font>
+            <Font size="29.0" />
+         </font>
+      </Label>
+      <Label layoutX="136.0" layoutY="263.0" text="Ответ">
+         <font>
+            <Font size="29.0" />
+         </font>
+      </Label>
+      <TextField fx:id="questionTextField" layoutX="136.0" layoutY="190.0" prefHeight="31.0" prefWidth="529.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="answerTextField" layoutX="136.0" layoutY="306.0" prefHeight="31.0" prefWidth="529.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>

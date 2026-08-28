@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.maxars.cardfx.controller.UpdateCategoryController">
+   <children>
+      <Button layoutX="303.0" layoutY="338.0" mnemonicParsing="false" onAction="#updateButton" text="Обновить">
+         <font>
+            <Font size="33.0" />
+         </font></Button>
+      <Label layoutX="165.0" layoutY="46.0" text="Обновить категорию">
+         <font>
+            <Font size="49.0" />
+         </font>
+      </Label>
+      <Label layoutX="132.0" layoutY="183.0" text="Название">
+         <font>
+            <Font size="29.0" />
+         </font>
+      </Label>
+      <TextField fx:id="nameTextField" layoutX="132.0" layoutY="226.0" prefHeight="31.0" prefWidth="542.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.maxars.cardfx.controller.RegistrationController">
+   <children>
+      <Button layoutX="257.0" layoutY="472.0" mnemonicParsing="false" onAction="#registrationButton" text="Зарегистрироваться">
+         <font>
+            <Font size="27.0" />
+         </font></Button>
+      <Label layoutX="260.0" layoutY="58.0" text="Регистрация">
+         <font>
+            <Font size="49.0" />
+         </font></Label>
+      <Label layoutX="127.0" layoutY="252.0" text="Логин">
+         <font>
+            <Font size="29.0" />
+         </font></Label>
+      <Label layoutX="127.0" layoutY="348.0" text="Пароль">
+         <font>
+            <Font size="29.0" />
+         </font></Label>
+      <Label layoutX="127.0" layoutY="160.0" text="Имя">
+         <font>
+            <Font size="29.0" />
+         </font></Label>
+      <TextField fx:id="nameTextField" layoutX="127.0" layoutY="203.0" prefHeight="31.0" prefWidth="547.0">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+      <TextField fx:id="loginTextField" layoutX="127.0" layoutY="295.0" prefHeight="31.0" prefWidth="547.0">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+      <TextField fx:id="passwordTextField" layoutX="127.0" layoutY="391.0" prefHeight="31.0" prefWidth="547.0">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+   </children>
+</AnchorPane>
